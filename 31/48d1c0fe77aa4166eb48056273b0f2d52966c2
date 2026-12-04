@@ -1,0 +1,30 @@
+src/test/java/com/vonage/client/video/ConnectRequestTest.java
+  s_dca9baa138bc4a::t_35783664942ca6 37,42-43
+  s_dca9baa138bc4a::t_ed60cc2ca84078 104-118
+  s_dca9baa138bc4a::t_d2fcf51386650d 103
+src/main/java/com/vonage/client/video/SubscriptionMode.java
+  s_dca9baa138bc4a::t_4c4cc5146462d8 1-44
+src/main/java/com/vonage/client/video/Websocket.java
+  s_dca9baa138bc4a::t_9dd8977075d9e7 35,53,67-74
+  s_dca9baa138bc4a::t_6f79a37e9ebac3 75-76
+src/main/java/com/vonage/client/video/ConnectRequest.java
+  s_dca9baa138bc4a::t_7591d2a701f1ab 186
+  s_dca9baa138bc4a::t_412cc341a8cb9d 65,175-183
+  s_dca9baa138bc4a::t_e1640a710e6823 184-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "3148d1c0fe77aa4166eb48056273b0f2d52966c2",
+  "prompts": {},
+  "sessions": {
+    "s_dca9baa138bc4a": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_9e8b787d-c849-4e96-9dbe-1e3ab32f9ccd",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
